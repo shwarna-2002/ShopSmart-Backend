@@ -1,0 +1,1001 @@
+id,name,category,price,rating
+1,Lite Mystery Thriller,Books,38419,3.1
+2,Elite Coffee Maker,Home,21987,4.2
+3,Smart Kids Storybook,Books,25214,4.7
+4,Ultra Mystery Thriller,Books,46123,4.1
+5,Elite Air Fryer,Home,7311,3.2
+6,Eco Car Cover,Automotive,28118,4.6
+7,Prime Treadmill,Sports,36743,4.5
+8,Lite Thermometer,Health,35555,4.3
+9,Premium Car Cover,Automotive,41204,4.6
+10,Prime BP Monitor,Health,48319,3.2
+11,Prime Olive Oil 1L,Grocery,4496,4.1
+12,Premium Rubiks Cube,Toys,19146,3.5
+13,Smart Desk Lamp,Home,41737,4.9
+14,Neo Air Fryer,Home,37744,3.9
+15,Elite Mixed Nuts,Grocery,39043,3.9
+16,Smart Dash Cam,Automotive,6573,3.1
+17,Max Biography,Books,11854,3.6
+18,Elite Instant Coffee,Grocery,30188,3.7
+19,Prime Fitness Tracker,Sports,46969,4.9
+20,Ultra Hair Serum,Beauty,21028,3.2
+21,Smart Bedsheet Set,Home,35501,4.0
+22,Eco Sneakers,Fashion,36103,3.7
+23,Ultra Jigsaw Puzzle,Toys,33323,3.2
+24,Smart Phone Holder,Automotive,10790,3.7
+25,Smart Seat Cover,Automotive,24594,4.6
+26,Ultra Dash Cam,Automotive,27043,3.2
+27,Max Analog Watch,Fashion,38881,4.0
+28,Elite RC Car,Toys,29380,4.3
+29,Lite First Aid Kit,Health,18097,3.9
+30,Elite Wall Clock,Home,36806,4.2
+31,Prime 4K Monitor,Electronics,17101,3.7
+32,Eco Treadmill,Sports,16637,3.3
+33,Elite Sunglasses,Fashion,22901,4.2
+34,Prime Basmati Rice 5kg,Grocery,27425,4.7
+35,Eco BP Monitor,Health,40342,4.5
+36,Elite Wireless Mouse,Electronics,29045,4.7
+37,Pro Manga,Books,32811,3.4
+38,Neo Dash Cam,Automotive,18065,4.4
+39,Neo Power Bank,Electronics,15602,4.1
+40,Max Treadmill,Sports,29988,4.5
+41,Lite Hair Dryer,Beauty,32507,4.4
+42,Pro Sneakers,Fashion,483,3.2
+43,Prime Action Figure,Toys,28503,3.8
+44,Premium Massage Gun,Health,40697,3.3
+45,Eco Hoodie,Fashion,10474,4.7
+46,Pro Desk Lamp,Home,31080,4.2
+47,Premium Self-Help Book,Books,45774,3.6
+48,Prime Thermometer,Health,6483,3.8
+49,Prime Rubiks Cube,Toys,21438,4.1
+50,Smart Analog Watch,Fashion,36388,3.6
+51,Pro Power Bank,Electronics,25261,4.7
+52,Prime Multivitamin,Health,40278,4.7
+53,Neo Seat Cover,Automotive,1242,4.7
+54,Premium Air Fryer,Home,49568,4.1
+55,Prime Headphones,Electronics,3641,4.5
+56,Ultra Perfume,Beauty,39917,4.3
+57,Neo Yoga Mat,Sports,28270,4.9
+58,Smart First Aid Kit,Health,7914,4.2
+59,Neo Car Cover,Automotive,36808,3.0
+60,Prime Power Bank,Electronics,36934,3.4
+61,Smart Building Blocks,Toys,36516,4.3
+62,Neo Desk Lamp,Home,45741,4.2
+63,Prime Basmati Rice 5kg,Grocery,40923,4.3
+64,Eco Resistance Bands,Sports,19414,3.8
+65,Prime Sunscreen,Beauty,37789,3.7
+66,Pro Cotton T-Shirt,Fashion,23959,3.2
+67,Max Smart Watch,Electronics,44950,3.5
+68,Prime Olive Oil 1L,Grocery,30802,3.8
+69,Lite Mixed Nuts,Grocery,4095,3.1
+70,Prime Leather Wallet,Fashion,24668,4.6
+71,Max Jigsaw Puzzle,Toys,49684,4.3
+72,Max Analog Watch,Fashion,47678,4.3
+73,Premium Running Shoes,Sports,2384,4.8
+74,Elite Basmati Rice 5kg,Grocery,10258,3.2
+75,Prime Yoga Mat,Sports,11194,4.7
+76,Max Multivitamin,Health,45206,3.4
+77,Lite Lipstick,Beauty,30701,3.9
+78,Elite Thermometer,Health,12476,4.8
+79,Pro Phone Holder,Automotive,29796,5.0
+80,Elite Lipstick,Beauty,34225,3.1
+81,Neo Honey,Grocery,28385,3.5
+82,Max Vacuum Cleaner,Home,13497,3.2
+83,Pro Seat Cover,Automotive,24567,3.5
+84,Prime Headphones,Electronics,49467,3.8
+85,Premium Rubiks Cube,Toys,8644,4.3
+86,Premium Bedsheet Set,Home,37265,3.3
+87,Pro Biography,Books,21574,4.8
+88,Max Fitness Tracker,Sports,17323,4.0
+89,Eco First Aid Kit,Health,31063,3.1
+90,Eco Building Blocks,Toys,7451,3.8
+91,Prime Vacuum Cleaner,Home,47669,4.1
+92,Max Resistance Bands,Sports,23453,4.6
+93,Eco Instant Coffee,Grocery,37648,4.7
+94,Smart Sneakers,Fashion,45886,3.3
+95,Eco Fitness Tracker,Sports,9192,3.0
+96,Eco First Aid Kit,Health,32863,3.5
+97,Premium Resistance Bands,Sports,20653,3.9
+98,Max Memory Foam Pillow,Home,18652,4.1
+99,Pro Self-Help Book,Books,10958,3.4
+100,Eco Wall Clock,Home,42485,4.3
+101,Elite Mixed Nuts,Grocery,33143,4.0
+102,Eco Bluetooth Speaker,Electronics,9188,3.2
+103,Pro Memory Foam Pillow,Home,24261,4.7
+104,Lite Dumbbells,Sports,835,4.6
+105,Smart Power Bank,Electronics,29684,3.9
+106,Lite Oats,Grocery,38535,3.2
+107,Eco Fitness Tracker,Sports,3792,3.4
+108,Smart Tyre Inflator,Automotive,32033,4.1
+109,Elite Oats,Grocery,31661,4.8
+110,Premium Denim Jeans,Fashion,5463,4.8
+111,Ultra Resistance Bands,Sports,33722,4.2
+112,Prime Mystery Thriller,Books,20635,3.9
+113,Elite Treadmill,Sports,44400,3.9
+114,Lite First Aid Kit,Health,43909,4.6
+115,Ultra Power Bank,Electronics,31661,3.4
+116,Ultra Dash Cam,Automotive,28054,3.7
+117,Max Perfume,Beauty,13719,3.8
+118,Prime Hair Dryer,Beauty,10105,4.1
+119,Eco Bedsheet Set,Home,35488,5.0
+120,Prime Car Vacuum,Automotive,407,3.2
+121,Eco Resistance Bands,Sports,27483,4.4
+122,Ultra Rubiks Cube,Toys,9277,4.8
+123,Eco Desk Lamp,Home,30168,3.9
+124,Prime Instant Coffee,Grocery,42506,3.7
+125,Eco Honey,Grocery,42771,3.2
+126,Neo BP Monitor,Health,38347,3.5
+127,Ultra Cookbook,Books,48554,4.8
+128,Lite Kids Storybook,Books,47679,4.7
+129,Prime Face Wash,Beauty,35168,4.2
+130,Smart Self-Help Book,Books,41712,3.8
+131,Pro Power Bank,Electronics,32722,3.0
+132,Max Mystery Thriller,Books,33683,3.7
+133,Pro Phone Holder,Automotive,42287,3.8
+134,Elite Hair Dryer,Beauty,17665,4.0
+135,Premium Kids Storybook,Books,16653,4.7
+136,Elite Olive Oil 1L,Grocery,15383,3.9
+137,Eco Green Tea,Grocery,41425,4.6
+138,Elite Denim Jeans,Fashion,20825,3.9
+139,Smart Desk Lamp,Home,29898,4.9
+140,Elite Self-Help Book,Books,48404,3.5
+141,Ultra Coffee Maker,Home,20818,4.7
+142,Max Action Figure,Toys,33866,4.6
+143,Ultra Kids Storybook,Books,11360,3.7
+144,Pro Treadmill,Sports,16787,4.5
+145,Ultra Tyre Inflator,Automotive,32912,3.7
+146,Prime Manga,Books,49469,3.9
+147,Pro Running Shoes,Sports,34598,3.4
+148,Neo Hair Dryer,Beauty,1242,4.9
+149,Max Memory Foam Pillow,Home,38689,3.6
+150,Smart Memory Foam Pillow,Home,41229,4.2
+151,Smart Board Game,Toys,41169,4.5
+152,Elite Bluetooth Speaker,Electronics,40269,4.6
+153,Pro Sunscreen,Beauty,39347,3.5
+154,Smart Lipstick,Beauty,34516,3.5
+155,Ultra Kids Storybook,Books,26271,3.6
+156,Prime Face Wash,Beauty,29506,4.9
+157,Pro Jigsaw Puzzle,Toys,11918,4.0
+158,Max Thermometer,Health,34732,3.9
+159,Ultra Multivitamin,Health,4656,3.8
+160,Eco Bluetooth Speaker,Electronics,40474,4.8
+161,Prime Board Game,Toys,1219,4.5
+162,Neo Car Cover,Automotive,7940,3.5
+163,Max Treadmill,Sports,25175,3.4
+164,Smart Headphones,Electronics,35217,3.8
+165,Neo BP Monitor,Health,13001,3.5
+166,Premium Kids Storybook,Books,6730,3.5
+167,Eco Coffee Maker,Home,24468,4.5
+168,Elite Face Cream,Beauty,45622,3.5
+169,Pro Car Cover,Automotive,36662,3.1
+170,Max Mixed Nuts,Grocery,23449,4.7
+171,Premium Face Wash,Beauty,46231,4.4
+172,Smart Oats,Grocery,19266,3.9
+173,Prime Digital Scale,Health,46081,4.0
+174,Smart Kids Storybook,Books,1538,4.4
+175,Pro Treadmill,Sports,13133,3.4
+176,Max Bluetooth Speaker,Electronics,17950,4.6
+177,Max Power Bank,Electronics,38348,3.5
+178,Ultra Headphones,Electronics,30189,3.6
+179,Elite Running Shoes,Sports,43945,4.9
+180,Elite Hoodie,Fashion,45085,3.5
+181,Elite Analog Watch,Fashion,24686,5.0
+182,Premium Face Wash,Beauty,22643,4.5
+183,Ultra First Aid Kit,Health,20265,4.1
+184,Eco Science Fiction Novel,Books,39598,4.7
+185,Prime Building Blocks,Toys,23067,3.7
+186,Pro Lipstick,Beauty,35421,4.3
+187,Eco Oats,Grocery,31805,4.7
+188,Max Oats,Grocery,8684,3.8
+189,Ultra Bedsheet Set,Home,33760,3.7
+190,Eco 4K Monitor,Electronics,45966,4.7
+191,Prime Running Shoes,Sports,30366,4.1
+192,Max Dash Cam,Automotive,1741,3.1
+193,Ultra Air Fryer,Home,43326,4.5
+194,Smart Basmati Rice 5kg,Grocery,14438,3.1
+195,Neo Wireless Mouse,Electronics,12989,4.1
+196,Lite Building Blocks,Toys,47541,3.7
+197,Premium Face Cream,Beauty,30392,4.1
+198,Eco Wireless Mouse,Electronics,13619,3.8
+199,Lite Cotton T-Shirt,Fashion,21996,3.5
+200,Prime Yoga Mat,Sports,35865,3.5
+201,Eco Gaming Keyboard,Electronics,28901,5.0
+202,Premium Basmati Rice 5kg,Grocery,49238,4.4
+203,Elite Wall Clock,Home,28642,3.8
+204,Ultra Yoga Mat,Sports,11925,3.4
+205,Pro Hair Dryer,Beauty,7298,3.9
+206,Elite Hoodie,Fashion,22290,4.9
+207,Prime Sunglasses,Fashion,47408,3.1
+208,Smart Leather Wallet,Fashion,23607,4.7
+209,Elite Power Bank,Electronics,26288,4.2
+210,Eco Action Figure,Toys,11120,3.4
+211,Max Bedsheet Set,Home,47566,3.2
+212,Eco Digital Scale,Health,21957,3.5
+213,Lite Wall Clock,Home,49470,4.1
+214,Ultra Dash Cam,Automotive,639,3.1
+215,Pro Yoga Mat,Sports,28267,3.8
+216,Elite Sunglasses,Fashion,33612,4.7
+217,Pro BP Monitor,Health,47173,4.8
+218,Pro Gaming Keyboard,Electronics,2521,4.2
+219,Eco Coffee Maker,Home,15221,5.0
+220,Smart Face Wash,Beauty,45110,4.0
+221,Smart Headphones,Electronics,9070,4.4
+222,Ultra Seat Cover,Automotive,47180,4.3
+223,Ultra Oats,Grocery,14489,4.0
+224,Elite Green Tea,Grocery,10848,3.0
+225,Prime Action Figure,Toys,48302,3.1
+226,Eco Hair Dryer,Beauty,25699,4.2
+227,Lite 4K Monitor,Electronics,47266,3.7
+228,Prime Analog Watch,Fashion,5228,3.3
+229,Ultra Phone Holder,Automotive,9015,3.5
+230,Prime Headphones,Electronics,38387,3.4
+231,Neo Kids Storybook,Books,9074,4.6
+232,Prime Building Blocks,Toys,33835,4.2
+233,Eco Thermometer,Health,4512,3.1
+234,Smart Car Cover,Automotive,1183,4.4
+235,Premium Kids Storybook,Books,20133,3.3
+236,Eco Sunscreen,Beauty,9824,5.0
+237,Prime Kids Storybook,Books,16458,4.1
+238,Neo BP Monitor,Health,33488,4.8
+239,Smart Memory Foam Pillow,Home,13481,3.8
+240,Neo Cookbook,Books,40146,4.4
+241,Max Desk Lamp,Home,22350,3.9
+242,Max Green Tea,Grocery,29837,4.5
+243,Ultra Face Cream,Beauty,16421,4.5
+244,Premium Honey,Grocery,22049,3.5
+245,Ultra RC Car,Toys,411,4.9
+246,Neo Honey,Grocery,32370,4.1
+247,Lite Lipstick,Beauty,40236,4.8
+248,Neo Basmati Rice 5kg,Grocery,12611,4.7
+249,Smart First Aid Kit,Health,13555,3.7
+250,Prime Power Bank,Electronics,43680,3.1
+251,Smart Hoodie,Fashion,12842,4.8
+252,Neo Action Figure,Toys,21309,3.9
+253,Max Manga,Books,18776,3.7
+254,Neo Fitness Tracker,Sports,31058,3.4
+255,Prime Mystery Thriller,Books,21860,4.8
+256,Max Manga,Books,4436,4.5
+257,Elite Bike Helmet,Automotive,49917,3.3
+258,Elite Tyre Inflator,Automotive,35193,4.7
+259,Smart Analog Watch,Fashion,8110,3.5
+260,Pro Car Cover,Automotive,42893,4.3
+261,Max Sneakers,Fashion,49302,4.6
+262,Pro Resistance Bands,Sports,46087,4.6
+263,Premium Car Cover,Automotive,17999,4.9
+264,Pro Analog Watch,Fashion,29075,3.8
+265,Max Doll House,Toys,20086,3.2
+266,Smart Dumbbells,Sports,25978,3.1
+267,Elite Hair Dryer,Beauty,26571,4.0
+268,Eco Hair Dryer,Beauty,5257,4.5
+269,Neo Jigsaw Puzzle,Toys,46769,3.9
+270,Neo Perfume,Beauty,1063,4.1
+271,Neo Manga,Books,5483,4.9
+272,Prime Bike Helmet,Automotive,23771,3.8
+273,Neo Face Wash,Beauty,38003,3.3
+274,Ultra Oats,Grocery,40519,4.0
+275,Prime Sunscreen,Beauty,19137,4.9
+276,Lite Rubiks Cube,Toys,31325,4.8
+277,Pro Cookbook,Books,43957,3.0
+278,Smart Resistance Bands,Sports,22406,4.9
+279,Smart Kids Storybook,Books,1837,5.0
+280,Neo Kids Storybook,Books,18378,4.6
+281,Ultra Analog Watch,Fashion,5906,4.2
+282,Eco Bluetooth Speaker,Electronics,22108,3.7
+283,Pro Thermometer,Health,43025,4.3
+284,Premium Cotton T-Shirt,Fashion,48173,3.5
+285,Smart Running Shoes,Sports,100,3.6
+286,Max Basmati Rice 5kg,Grocery,14084,4.3
+287,Max BP Monitor,Health,1553,4.3
+288,Ultra Desk Lamp,Home,555,4.1
+289,Ultra Mixed Nuts,Grocery,3336,4.5
+290,Max Face Wash,Beauty,28748,4.7
+291,Max Seat Cover,Automotive,8383,4.9
+292,Smart 4K Monitor,Electronics,20607,3.7
+293,Pro Protein Powder,Health,34782,4.3
+294,Eco Cookbook,Books,47638,3.8
+295,Pro Running Shoes,Sports,42837,3.7
+296,Smart Air Fryer,Home,27333,3.8
+297,Max Hair Dryer,Beauty,19300,4.0
+298,Smart Building Blocks,Toys,21067,3.6
+299,Ultra Multivitamin,Health,46129,4.8
+300,Lite Tyre Inflator,Automotive,17242,3.8
+301,Max Dumbbells,Sports,18520,3.3
+302,Max Olive Oil 1L,Grocery,19511,4.2
+303,Ultra Water Bottle,Sports,34602,3.1
+304,Elite Honey,Grocery,11787,4.7
+305,Premium First Aid Kit,Health,12885,3.6
+306,Neo Perfume,Beauty,33799,3.5
+307,Pro Smart Watch,Electronics,18662,3.7
+308,Pro Hair Serum,Beauty,33885,3.6
+309,Pro Sunglasses,Fashion,34189,4.1
+310,Elite Gaming Keyboard,Electronics,17968,3.8
+311,Eco Dash Cam,Automotive,2796,4.6
+312,Lite Headphones,Electronics,47228,3.2
+313,Prime Hair Serum,Beauty,47977,3.5
+314,Smart Thermometer,Health,39763,4.6
+315,Eco Rubiks Cube,Toys,35374,4.1
+316,Prime Car Cover,Automotive,20853,4.4
+317,Pro Lipstick,Beauty,33333,3.9
+318,Ultra Bedsheet Set,Home,29276,4.6
+319,Prime Olive Oil 1L,Grocery,8226,4.6
+320,Lite Leather Wallet,Fashion,43691,3.3
+321,Elite Water Bottle,Sports,34357,4.0
+322,Max Mystery Thriller,Books,4040,4.6
+323,Ultra Instant Coffee,Grocery,419,3.7
+324,Neo 4K Monitor,Electronics,28791,3.9
+325,Elite Jigsaw Puzzle,Toys,44489,3.3
+326,Premium Hoodie,Fashion,39059,4.9
+327,Smart Analog Watch,Fashion,6316,4.5
+328,Premium Power Bank,Electronics,35551,3.6
+329,Lite Wireless Mouse,Electronics,44167,4.6
+330,Premium Car Vacuum,Automotive,1091,4.9
+331,Ultra First Aid Kit,Health,40436,4.3
+332,Ultra Thermometer,Health,20658,3.3
+333,Premium Power Bank,Electronics,36068,4.4
+334,Smart Car Cover,Automotive,33039,3.7
+335,Neo RC Car,Toys,23414,4.0
+336,Prime Memory Foam Pillow,Home,22605,3.8
+337,Prime Seat Cover,Automotive,33781,4.0
+338,Ultra Denim Jeans,Fashion,23382,4.1
+339,Pro Green Tea,Grocery,858,3.7
+340,Ultra Multivitamin,Health,37008,4.3
+341,Neo Dash Cam,Automotive,41092,3.7
+342,Smart Sneakers,Fashion,40358,4.8
+343,Prime Water Bottle,Sports,7070,3.2
+344,Prime Multivitamin,Health,8129,3.5
+345,Lite Doll House,Toys,49619,4.7
+346,Max Phone Holder,Automotive,9080,4.2
+347,Eco Leather Wallet,Fashion,13593,4.0
+348,Ultra Dumbbells,Sports,371,3.6
+349,Eco Thermometer,Health,37776,4.1
+350,Neo Sunglasses,Fashion,21798,3.3
+351,Max Wall Clock,Home,5932,3.4
+352,Ultra Phone Holder,Automotive,3578,4.9
+353,Smart Science Fiction Novel,Books,20009,3.2
+354,Pro Seat Cover,Automotive,10540,3.7
+355,Ultra RC Car,Toys,651,3.7
+356,Smart Building Blocks,Toys,14521,4.2
+357,Prime Green Tea,Grocery,47793,3.5
+358,Neo Rubiks Cube,Toys,12762,3.8
+359,Pro Analog Watch,Fashion,22370,4.9
+360,Pro Tyre Inflator,Automotive,3259,3.7
+361,Eco Gaming Keyboard,Electronics,5893,4.7
+362,Premium Car Cover,Automotive,18116,3.5
+363,Max Analog Watch,Fashion,22666,3.4
+364,Elite Gaming Keyboard,Electronics,48504,3.3
+365,Neo Protein Powder,Health,27071,3.5
+366,Max Analog Watch,Fashion,9891,3.8
+367,Elite Treadmill,Sports,11380,4.4
+368,Premium Green Tea,Grocery,32798,3.7
+369,Eco Hoodie,Fashion,42417,4.5
+370,Pro Headphones,Electronics,45278,3.2
+371,Smart Sunscreen,Beauty,22503,3.3
+372,Ultra Hoodie,Fashion,3970,4.0
+373,Lite Cotton T-Shirt,Fashion,17446,3.0
+374,Lite RC Car,Toys,45367,3.9
+375,Prime Rubiks Cube,Toys,29277,4.8
+376,Ultra Vacuum Cleaner,Home,2741,3.8
+377,Eco Seat Cover,Automotive,22539,3.8
+378,Lite Wall Clock,Home,46002,3.1
+379,Max Doll House,Toys,43283,3.7
+380,Elite Basmati Rice 5kg,Grocery,38249,5.0
+381,Eco Hair Dryer,Beauty,19592,4.6
+382,Eco Analog Watch,Fashion,19195,4.0
+383,Neo Coffee Maker,Home,15279,3.8
+384,Lite 4K Monitor,Electronics,22066,3.1
+385,Eco RC Car,Toys,46945,4.2
+386,Premium Smart Watch,Electronics,27378,4.2
+387,Eco Instant Coffee,Grocery,39096,3.4
+388,Max Smart Watch,Electronics,28098,3.0
+389,Max Mixed Nuts,Grocery,33935,3.9
+390,Neo Action Figure,Toys,45399,4.1
+391,Premium Building Blocks,Toys,1405,3.6
+392,Max Digital Scale,Health,7359,4.6
+393,Ultra Gaming Keyboard,Electronics,38379,4.0
+394,Elite Coffee Maker,Home,5975,4.9
+395,Neo Wall Clock,Home,22160,4.7
+396,Eco Face Cream,Beauty,46118,3.5
+397,Elite Running Shoes,Sports,22318,4.9
+398,Max Memory Foam Pillow,Home,37180,3.7
+399,Neo Action Figure,Toys,31757,3.6
+400,Pro Biography,Books,8413,4.8
+401,Ultra Multivitamin,Health,32582,4.4
+402,Lite Cotton T-Shirt,Fashion,8876,4.2
+403,Eco Car Cover,Automotive,11317,3.2
+404,Elite Power Bank,Electronics,44620,4.1
+405,Eco Dumbbells,Sports,31838,4.0
+406,Smart Self-Help Book,Books,18799,3.6
+407,Elite Oats,Grocery,20113,5.0
+408,Ultra Wireless Mouse,Electronics,34803,3.5
+409,Neo Bike Helmet,Automotive,28177,4.3
+410,Neo Mystery Thriller,Books,7203,4.2
+411,Prime Memory Foam Pillow,Home,21071,4.1
+412,Eco Biography,Books,18258,3.4
+413,Smart Science Fiction Novel,Books,24448,3.1
+414,Neo Bedsheet Set,Home,1635,3.9
+415,Premium Fitness Tracker,Sports,48302,4.2
+416,Max Action Figure,Toys,39549,3.4
+417,Prime Power Bank,Electronics,48332,4.4
+418,Neo Mixed Nuts,Grocery,21911,3.9
+419,Smart Phone Holder,Automotive,22667,3.3
+420,Prime Bedsheet Set,Home,20414,4.0
+421,Smart Air Fryer,Home,34320,3.1
+422,Neo Dash Cam,Automotive,9482,4.0
+423,Ultra Self-Help Book,Books,46570,4.5
+424,Premium Jigsaw Puzzle,Toys,2478,3.3
+425,Ultra Bluetooth Speaker,Electronics,17788,4.9
+426,Max Science Fiction Novel,Books,44874,4.5
+427,Eco Car Cover,Automotive,29927,4.8
+428,Premium Bike Helmet,Automotive,7590,4.5
+429,Prime Car Vacuum,Automotive,32192,4.9
+430,Prime Mixed Nuts,Grocery,178,3.5
+431,Eco Phone Holder,Automotive,28847,4.8
+432,Max Sunglasses,Fashion,26484,3.5
+433,Lite 4K Monitor,Electronics,10893,3.6
+434,Eco Bluetooth Speaker,Electronics,10296,4.3
+435,Neo Bluetooth Speaker,Electronics,29830,3.2
+436,Smart Face Cream,Beauty,25560,4.2
+437,Prime Face Wash,Beauty,22758,4.0
+438,Elite Bluetooth Speaker,Electronics,25152,3.8
+439,Max RC Car,Toys,1237,3.7
+440,Ultra Manga,Books,18455,4.4
+441,Prime Olive Oil 1L,Grocery,35070,3.1
+442,Ultra Fitness Tracker,Sports,14727,3.3
+443,Neo Air Fryer,Home,19963,3.7
+444,Elite Fitness Tracker,Sports,21610,3.6
+445,Max Sunglasses,Fashion,36130,3.0
+446,Premium Massage Gun,Health,29680,4.3
+447,Smart Manga,Books,9124,4.3
+448,Premium Water Bottle,Sports,25746,4.0
+449,Neo Olive Oil 1L,Grocery,22554,3.5
+450,Ultra Face Cream,Beauty,18109,3.9
+451,Elite Thermometer,Health,43197,3.6
+452,Premium Car Cover,Automotive,8705,3.5
+453,Smart Basmati Rice 5kg,Grocery,2323,4.0
+454,Pro Leather Wallet,Fashion,17541,4.9
+455,Pro RC Car,Toys,9298,3.3
+456,Prime Running Shoes,Sports,43845,3.3
+457,Elite Coffee Maker,Home,46838,4.5
+458,Lite Dash Cam,Automotive,18393,3.6
+459,Lite Gaming Keyboard,Electronics,46206,3.5
+460,Prime Car Cover,Automotive,17651,3.7
+461,Max Car Cover,Automotive,22318,3.0
+462,Lite Analog Watch,Fashion,43551,3.7
+463,Lite Action Figure,Toys,44654,4.6
+464,Premium Bedsheet Set,Home,20323,3.1
+465,Neo Treadmill,Sports,17861,3.2
+466,Prime Desk Lamp,Home,28235,4.5
+467,Prime Wireless Mouse,Electronics,36278,3.2
+468,Smart Gaming Keyboard,Electronics,46531,4.4
+469,Ultra Hair Serum,Beauty,19642,4.3
+470,Prime Car Cover,Automotive,44616,4.2
+471,Pro Coffee Maker,Home,24298,3.5
+472,Lite Doll House,Toys,30257,4.7
+473,Elite Olive Oil 1L,Grocery,4048,3.2
+474,Neo Bike Helmet,Automotive,34075,3.4
+475,Premium Thermometer,Health,36818,5.0
+476,Smart Rubiks Cube,Toys,41876,4.6
+477,Lite Multivitamin,Health,46127,4.5
+478,Smart Resistance Bands,Sports,31567,4.8
+479,Ultra Mystery Thriller,Books,35034,4.2
+480,Pro Lipstick,Beauty,35019,4.2
+481,Smart Digital Scale,Health,1314,3.6
+482,Eco Self-Help Book,Books,28180,4.3
+483,Smart Sunglasses,Fashion,23927,4.7
+484,Max Bike Helmet,Automotive,44489,4.3
+485,Eco Leather Wallet,Fashion,26827,4.9
+486,Prime Hoodie,Fashion,13260,3.3
+487,Neo Rubiks Cube,Toys,5281,5.0
+488,Eco Dash Cam,Automotive,21109,5.0
+489,Lite Hoodie,Fashion,4661,4.9
+490,Premium Face Wash,Beauty,6386,3.6
+491,Elite Multivitamin,Health,17892,3.8
+492,Elite Protein Powder,Health,8498,3.9
+493,Eco Doll House,Toys,27479,3.2
+494,Neo Thermometer,Health,43991,4.4
+495,Lite Power Bank,Electronics,4389,3.1
+496,Smart Lipstick,Beauty,31183,4.5
+497,Lite Oats,Grocery,32490,4.3
+498,Prime Mixed Nuts,Grocery,42326,4.2
+499,Elite Dash Cam,Automotive,47273,3.6
+500,Prime Dumbbells,Sports,14088,4.2
+501,Max Dash Cam,Automotive,8843,3.2
+502,Pro Phone Holder,Automotive,14581,3.5
+503,Premium Running Shoes,Sports,46089,5.0
+504,Lite Cotton T-Shirt,Fashion,35011,3.1
+505,Elite Manga,Books,44676,4.7
+506,Eco Science Fiction Novel,Books,14933,4.1
+507,Prime Analog Watch,Fashion,38045,3.4
+508,Max Running Shoes,Sports,6828,4.1
+509,Smart Air Fryer,Home,19577,4.5
+510,Elite Massage Gun,Health,48559,4.6
+511,Pro Car Cover,Automotive,9697,4.3
+512,Smart Cookbook,Books,16128,4.3
+513,Premium Building Blocks,Toys,30329,3.1
+514,Premium Thermometer,Health,7927,3.9
+515,Ultra Building Blocks,Toys,23813,3.2
+516,Ultra Sunglasses,Fashion,9265,4.4
+517,Prime Mystery Thriller,Books,349,4.9
+518,Elite Thermometer,Health,8774,4.1
+519,Elite Hair Dryer,Beauty,34788,5.0
+520,Neo RC Car,Toys,14915,4.6
+521,Neo Tyre Inflator,Automotive,11122,3.6
+522,Max Sneakers,Fashion,34343,3.7
+523,Neo Honey,Grocery,23174,3.3
+524,Lite Hair Serum,Beauty,39782,3.4
+525,Ultra Bedsheet Set,Home,33462,4.4
+526,Smart Face Wash,Beauty,48269,3.2
+527,Eco Dash Cam,Automotive,11555,3.2
+528,Smart Treadmill,Sports,2617,4.6
+529,Smart RC Car,Toys,39104,3.3
+530,Eco Coffee Maker,Home,21390,3.1
+531,Smart Denim Jeans,Fashion,9026,4.2
+532,Lite Coffee Maker,Home,44678,4.2
+533,Neo Building Blocks,Toys,15255,4.2
+534,Max Desk Lamp,Home,39670,3.3
+535,Ultra RC Car,Toys,33516,4.3
+536,Elite Building Blocks,Toys,23435,3.3
+537,Elite Face Wash,Beauty,32864,3.0
+538,Ultra Fitness Tracker,Sports,49874,3.7
+539,Neo Car Cover,Automotive,12777,3.1
+540,Neo Doll House,Toys,30954,4.7
+541,Prime Basmati Rice 5kg,Grocery,31609,4.3
+542,Neo Analog Watch,Fashion,12451,4.7
+543,Neo Air Fryer,Home,10137,3.6
+544,Eco Car Cover,Automotive,40228,3.3
+545,Pro Headphones,Electronics,22508,3.3
+546,Max Phone Holder,Automotive,12030,3.9
+547,Eco Doll House,Toys,15729,3.4
+548,Pro Instant Coffee,Grocery,36125,3.9
+549,Max First Aid Kit,Health,1434,4.5
+550,Prime Hair Dryer,Beauty,31473,4.7
+551,Eco Tyre Inflator,Automotive,3323,4.9
+552,Ultra Mixed Nuts,Grocery,4645,3.4
+553,Eco Hoodie,Fashion,48190,4.9
+554,Neo Science Fiction Novel,Books,19838,3.9
+555,Premium Fitness Tracker,Sports,24280,4.5
+556,Ultra Cookbook,Books,30263,4.4
+557,Prime Action Figure,Toys,40433,5.0
+558,Ultra Water Bottle,Sports,43233,3.8
+559,Ultra Jigsaw Puzzle,Toys,13177,3.2
+560,Max First Aid Kit,Health,36237,3.2
+561,Prime Seat Cover,Automotive,6679,3.4
+562,Neo Oats,Grocery,9448,3.7
+563,Ultra Sneakers,Fashion,28694,4.6
+564,Prime Gaming Keyboard,Electronics,29515,4.7
+565,Elite Denim Jeans,Fashion,10366,3.6
+566,Pro RC Car,Toys,36651,4.0
+567,Prime Coffee Maker,Home,7399,3.1
+568,Elite Leather Wallet,Fashion,27453,4.1
+569,Max BP Monitor,Health,22729,3.7
+570,Lite BP Monitor,Health,29520,3.5
+571,Prime Gaming Keyboard,Electronics,38251,3.7
+572,Eco Board Game,Toys,5660,3.4
+573,Prime Biography,Books,19703,3.9
+574,Max Phone Holder,Automotive,38636,3.5
+575,Premium Doll House,Toys,44501,4.0
+576,Pro Vacuum Cleaner,Home,12653,3.2
+577,Elite Lipstick,Beauty,44402,4.9
+578,Neo Dumbbells,Sports,16493,4.1
+579,Prime Air Fryer,Home,47850,4.5
+580,Premium Perfume,Beauty,8045,4.9
+581,Neo Doll House,Toys,42841,3.8
+582,Elite Water Bottle,Sports,22532,3.7
+583,Max Hair Dryer,Beauty,3451,3.3
+584,Neo Leather Wallet,Fashion,35744,3.4
+585,Elite Air Fryer,Home,6857,3.4
+586,Pro Memory Foam Pillow,Home,20052,3.7
+587,Eco Bedsheet Set,Home,26164,3.9
+588,Premium Basmati Rice 5kg,Grocery,33727,4.8
+589,Elite Board Game,Toys,34885,3.8
+590,Lite Rubiks Cube,Toys,42685,3.7
+591,Neo Sneakers,Fashion,31366,3.1
+592,Max Gaming Keyboard,Electronics,28883,4.5
+593,Lite Hair Serum,Beauty,42357,3.3
+594,Eco Perfume,Beauty,6473,3.0
+595,Pro Honey,Grocery,36359,4.1
+596,Smart Sunglasses,Fashion,41688,3.7
+597,Ultra Thermometer,Health,28602,4.3
+598,Max Yoga Mat,Sports,30278,4.4
+599,Max Mystery Thriller,Books,5076,3.6
+600,Neo Sunglasses,Fashion,32612,5.0
+601,Smart Running Shoes,Sports,49602,4.4
+602,Pro Self-Help Book,Books,15345,4.2
+603,Smart Headphones,Electronics,26719,4.7
+604,Neo Mystery Thriller,Books,44146,4.6
+605,Neo Bluetooth Speaker,Electronics,11630,3.2
+606,Ultra Olive Oil 1L,Grocery,44131,3.6
+607,Smart Gaming Keyboard,Electronics,20783,3.8
+608,Max Water Bottle,Sports,23402,4.8
+609,Lite Massage Gun,Health,15954,4.5
+610,Pro Thermometer,Health,8574,3.1
+611,Neo Face Wash,Beauty,2662,3.7
+612,Ultra Thermometer,Health,49753,4.8
+613,Neo Yoga Mat,Sports,7758,4.1
+614,Lite Hoodie,Fashion,16258,3.9
+615,Max Denim Jeans,Fashion,21029,4.9
+616,Prime Rubiks Cube,Toys,22304,4.2
+617,Pro RC Car,Toys,21405,3.6
+618,Eco Sneakers,Fashion,19075,3.4
+619,Eco Science Fiction Novel,Books,43556,4.2
+620,Neo Thermometer,Health,27803,3.2
+621,Eco Science Fiction Novel,Books,21803,4.7
+622,Premium Doll House,Toys,1685,4.3
+623,Ultra RC Car,Toys,9134,3.2
+624,Lite RC Car,Toys,23838,3.3
+625,Eco Water Bottle,Sports,43615,3.3
+626,Prime RC Car,Toys,43077,3.3
+627,Ultra Hair Dryer,Beauty,45399,4.8
+628,Ultra Doll House,Toys,34839,3.6
+629,Lite Thermometer,Health,30994,4.6
+630,Neo Sunscreen,Beauty,21968,3.6
+631,Lite First Aid Kit,Health,17744,3.2
+632,Lite Air Fryer,Home,10450,4.4
+633,Premium Kids Storybook,Books,16428,3.7
+634,Elite Board Game,Toys,7084,3.5
+635,Smart Hair Serum,Beauty,33649,3.4
+636,Smart Car Cover,Automotive,4902,5.0
+637,Eco Building Blocks,Toys,31935,3.6
+638,Premium Wireless Mouse,Electronics,875,4.8
+639,Eco Basmati Rice 5kg,Grocery,32009,3.8
+640,Max Action Figure,Toys,9163,3.1
+641,Prime First Aid Kit,Health,1628,3.7
+642,Neo Dumbbells,Sports,39954,3.4
+643,Elite Dash Cam,Automotive,35544,3.7
+644,Neo Cookbook,Books,32536,4.9
+645,Max Building Blocks,Toys,14566,3.9
+646,Smart Face Cream,Beauty,44759,4.1
+647,Neo Green Tea,Grocery,8284,4.0
+648,Elite Multivitamin,Health,721,3.4
+649,Eco Instant Coffee,Grocery,47323,3.8
+650,Smart Mystery Thriller,Books,42093,4.5
+651,Neo Action Figure,Toys,43424,3.7
+652,Neo Treadmill,Sports,40530,4.1
+653,Pro Seat Cover,Automotive,30663,3.7
+654,Premium Manga,Books,44615,4.6
+655,Ultra Cookbook,Books,33594,3.9
+656,Max Air Fryer,Home,32898,4.4
+657,Elite Olive Oil 1L,Grocery,11979,3.9
+658,Max First Aid Kit,Health,1586,4.7
+659,Eco Bike Helmet,Automotive,5827,4.4
+660,Prime Air Fryer,Home,16122,3.8
+661,Prime Water Bottle,Sports,5867,3.2
+662,Eco Car Vacuum,Automotive,35861,3.7
+663,Pro Bike Helmet,Automotive,41656,4.2
+664,Lite Car Cover,Automotive,11907,3.7
+665,Pro Self-Help Book,Books,35481,4.4
+666,Lite Digital Scale,Health,2242,3.6
+667,Lite Board Game,Toys,18484,4.4
+668,Lite Cookbook,Books,28484,3.6
+669,Pro Phone Holder,Automotive,36645,4.4
+670,Eco Analog Watch,Fashion,42188,4.2
+671,Elite Basmati Rice 5kg,Grocery,17911,3.2
+672,Prime Smart Watch,Electronics,46176,3.2
+673,Lite Gaming Keyboard,Electronics,21559,4.9
+674,Eco Coffee Maker,Home,32219,3.6
+675,Eco Yoga Mat,Sports,41018,3.8
+676,Pro Gaming Keyboard,Electronics,13553,4.4
+677,Lite Power Bank,Electronics,35877,3.7
+678,Elite Memory Foam Pillow,Home,43308,3.2
+679,Pro Mystery Thriller,Books,47689,4.4
+680,Premium Lipstick,Beauty,44404,3.5
+681,Prime Sunscreen,Beauty,4586,4.9
+682,Premium Hoodie,Fashion,30529,3.3
+683,Elite Yoga Mat,Sports,29055,3.6
+684,Eco Self-Help Book,Books,37594,3.6
+685,Elite Smart Watch,Electronics,11157,3.1
+686,Neo Resistance Bands,Sports,27510,4.8
+687,Max First Aid Kit,Health,46941,3.2
+688,Lite Coffee Maker,Home,24697,3.9
+689,Elite Tyre Inflator,Automotive,22280,3.8
+690,Premium Lipstick,Beauty,6450,3.6
+691,Prime Protein Powder,Health,38386,4.8
+692,Premium Smart Watch,Electronics,6875,3.2
+693,Premium Perfume,Beauty,15600,4.0
+694,Premium Analog Watch,Fashion,13758,3.8
+695,Premium Board Game,Toys,32376,4.5
+696,Neo Perfume,Beauty,19178,3.9
+697,Prime 4K Monitor,Electronics,35505,4.6
+698,Neo Face Wash,Beauty,46873,3.9
+699,Max Leather Wallet,Fashion,6473,4.5
+700,Prime Car Vacuum,Automotive,35847,4.2
+701,Prime Air Fryer,Home,44282,4.3
+702,Eco Cotton T-Shirt,Fashion,18971,3.2
+703,Prime Digital Scale,Health,14128,3.6
+704,Prime Protein Powder,Health,49415,3.0
+705,Max Analog Watch,Fashion,31665,4.2
+706,Lite Jigsaw Puzzle,Toys,46290,3.5
+707,Lite Dash Cam,Automotive,11937,4.5
+708,Neo Action Figure,Toys,17192,4.3
+709,Lite Dumbbells,Sports,37834,3.5
+710,Max Self-Help Book,Books,21837,4.8
+711,Prime Hoodie,Fashion,13398,3.4
+712,Lite Running Shoes,Sports,28955,4.9
+713,Smart Tyre Inflator,Automotive,44413,4.0
+714,Premium Sneakers,Fashion,2643,4.7
+715,Max Sneakers,Fashion,1210,4.5
+716,Eco Multivitamin,Health,22168,3.3
+717,Neo Science Fiction Novel,Books,39314,3.7
+718,Lite Mixed Nuts,Grocery,35490,5.0
+719,Prime Resistance Bands,Sports,20894,4.0
+720,Premium Hoodie,Fashion,32404,3.8
+721,Eco Hoodie,Fashion,25131,4.7
+722,Eco Air Fryer,Home,20898,3.8
+723,Neo Olive Oil 1L,Grocery,10580,4.8
+724,Prime Water Bottle,Sports,24489,3.4
+725,Lite Bedsheet Set,Home,45012,3.4
+726,Neo Board Game,Toys,30324,4.1
+727,Eco Massage Gun,Health,35283,4.5
+728,Smart Face Cream,Beauty,6878,3.7
+729,Lite Gaming Keyboard,Electronics,4500,3.9
+730,Eco Wall Clock,Home,25358,4.0
+731,Premium Air Fryer,Home,19874,4.4
+732,Lite Cotton T-Shirt,Fashion,15381,4.9
+733,Neo Face Cream,Beauty,2010,3.7
+734,Elite Lipstick,Beauty,5731,4.2
+735,Max Air Fryer,Home,13859,4.4
+736,Pro 4K Monitor,Electronics,22818,4.7
+737,Prime Running Shoes,Sports,106,3.9
+738,Prime RC Car,Toys,42258,5.0
+739,Smart Power Bank,Electronics,23182,4.8
+740,Eco Doll House,Toys,36359,4.5
+741,Lite Biography,Books,42117,4.3
+742,Eco Car Cover,Automotive,47770,4.7
+743,Neo Tyre Inflator,Automotive,1498,4.3
+744,Max Headphones,Electronics,30821,3.9
+745,Elite Digital Scale,Health,23475,4.6
+746,Ultra Bike Helmet,Automotive,35041,4.6
+747,Ultra Denim Jeans,Fashion,7295,4.1
+748,Eco Wall Clock,Home,423,3.3
+749,Max Gaming Keyboard,Electronics,26160,4.5
+750,Max Oats,Grocery,2811,3.4
+751,Neo First Aid Kit,Health,26069,4.2
+752,Prime Fitness Tracker,Sports,10105,3.6
+753,Max Face Cream,Beauty,43376,3.4
+754,Prime Thermometer,Health,37628,3.3
+755,Max Hair Serum,Beauty,42834,4.8
+756,Ultra Hair Dryer,Beauty,38889,4.5
+757,Premium Cookbook,Books,33247,3.5
+758,Smart Tyre Inflator,Automotive,5666,4.9
+759,Max Jigsaw Puzzle,Toys,10523,3.4
+760,Eco Olive Oil 1L,Grocery,5771,3.1
+761,Elite RC Car,Toys,6441,4.3
+762,Smart Massage Gun,Health,8562,3.6
+763,Neo Treadmill,Sports,36269,4.8
+764,Pro Massage Gun,Health,12523,4.7
+765,Prime Coffee Maker,Home,38327,3.3
+766,Premium Action Figure,Toys,9742,4.7
+767,Lite Yoga Mat,Sports,25098,3.2
+768,Eco Car Cover,Automotive,29153,3.0
+769,Max Power Bank,Electronics,18353,4.0
+770,Max Protein Powder,Health,7089,3.1
+771,Prime Water Bottle,Sports,13259,3.3
+772,Smart Action Figure,Toys,6115,3.9
+773,Max 4K Monitor,Electronics,49095,3.6
+774,Eco Leather Wallet,Fashion,42313,4.8
+775,Smart Board Game,Toys,33678,3.7
+776,Smart Leather Wallet,Fashion,21574,4.8
+777,Elite Headphones,Electronics,22267,4.8
+778,Pro Basmati Rice 5kg,Grocery,22875,3.2
+779,Smart Honey,Grocery,29014,4.8
+780,Smart Hoodie,Fashion,2365,3.9
+781,Neo Massage Gun,Health,4028,3.8
+782,Neo Mystery Thriller,Books,29131,4.7
+783,Pro Wall Clock,Home,33601,3.1
+784,Ultra Digital Scale,Health,48169,3.7
+785,Ultra Power Bank,Electronics,3198,4.7
+786,Eco Bluetooth Speaker,Electronics,34558,4.4
+787,Premium Dash Cam,Automotive,34413,4.6
+788,Premium Desk Lamp,Home,35644,4.9
+789,Max Action Figure,Toys,2053,3.7
+790,Smart Basmati Rice 5kg,Grocery,18955,4.2
+791,Premium Face Wash,Beauty,33621,3.2
+792,Neo Denim Jeans,Fashion,1650,3.5
+793,Elite Lipstick,Beauty,45457,3.8
+794,Ultra Doll House,Toys,43839,3.9
+795,Prime Car Cover,Automotive,30443,4.1
+796,Ultra Hair Dryer,Beauty,14949,4.6
+797,Eco Seat Cover,Automotive,47191,4.4
+798,Prime Hoodie,Fashion,7169,3.8
+799,Max Memory Foam Pillow,Home,8318,4.5
+800,Eco Yoga Mat,Sports,13888,3.8
+801,Max First Aid Kit,Health,44442,4.2
+802,Premium Manga,Books,14265,4.1
+803,Premium Yoga Mat,Sports,22872,3.4
+804,Prime Dash Cam,Automotive,29367,4.2
+805,Lite Mystery Thriller,Books,23989,4.4
+806,Eco Leather Wallet,Fashion,44158,4.8
+807,Smart Hoodie,Fashion,14476,3.7
+808,Lite Rubiks Cube,Toys,39426,4.9
+809,Smart Science Fiction Novel,Books,4841,3.6
+810,Pro Cotton T-Shirt,Fashion,20797,4.9
+811,Smart Bedsheet Set,Home,48556,4.5
+812,Max Sneakers,Fashion,31429,4.0
+813,Max Mixed Nuts,Grocery,9330,4.9
+814,Eco Sunscreen,Beauty,24414,4.1
+815,Eco Kids Storybook,Books,23700,3.0
+816,Prime Sneakers,Fashion,39565,4.3
+817,Lite BP Monitor,Health,27031,4.3
+818,Pro Treadmill,Sports,10760,4.5
+819,Prime Headphones,Electronics,8756,4.3
+820,Neo Denim Jeans,Fashion,4167,3.9
+821,Neo Wall Clock,Home,37811,4.0
+822,Smart Manga,Books,7746,3.9
+823,Eco Manga,Books,26427,4.1
+824,Lite Green Tea,Grocery,45016,4.4
+825,Smart Thermometer,Health,28012,3.5
+826,Premium Olive Oil 1L,Grocery,12809,3.7
+827,Pro Building Blocks,Toys,12397,4.9
+828,Max BP Monitor,Health,49994,3.3
+829,Eco Mixed Nuts,Grocery,29116,4.0
+830,Neo Treadmill,Sports,37953,5.0
+831,Elite Car Vacuum,Automotive,17968,3.0
+832,Max Board Game,Toys,41513,4.4
+833,Neo Phone Holder,Automotive,26228,4.4
+834,Elite Wireless Mouse,Electronics,2015,3.5
+835,Ultra Coffee Maker,Home,8674,4.8
+836,Prime Wall Clock,Home,11911,3.7
+837,Eco Face Cream,Beauty,1042,4.9
+838,Neo Smart Watch,Electronics,22109,3.8
+839,Ultra RC Car,Toys,49689,3.7
+840,Lite Building Blocks,Toys,43858,3.3
+841,Premium Treadmill,Sports,39458,4.1
+842,Eco Coffee Maker,Home,28515,4.5
+843,Pro Doll House,Toys,47609,4.2
+844,Neo Oats,Grocery,23294,4.3
+845,Neo 4K Monitor,Electronics,37814,3.1
+846,Lite Dash Cam,Automotive,46515,3.6
+847,Max BP Monitor,Health,44964,3.7
+848,Premium Sunscreen,Beauty,6942,4.0
+849,Prime Dumbbells,Sports,48260,3.8
+850,Prime Smart Watch,Electronics,40994,3.2
+851,Premium Water Bottle,Sports,25797,3.6
+852,Elite Phone Holder,Automotive,40719,3.7
+853,Eco Yoga Mat,Sports,20593,3.2
+854,Lite Bedsheet Set,Home,17122,4.9
+855,Premium Dumbbells,Sports,29675,4.9
+856,Elite Headphones,Electronics,9810,5.0
+857,Neo Lipstick,Beauty,7870,3.2
+858,Eco Digital Scale,Health,48882,3.7
+859,Eco Board Game,Toys,12634,4.4
+860,Lite Denim Jeans,Fashion,19373,3.3
+861,Neo Digital Scale,Health,34928,3.3
+862,Pro Car Vacuum,Automotive,37633,4.5
+863,Pro Perfume,Beauty,33339,3.9
+864,Eco Face Cream,Beauty,46528,5.0
+865,Premium Green Tea,Grocery,48909,3.4
+866,Pro Car Vacuum,Automotive,8213,4.2
+867,Neo Coffee Maker,Home,49132,3.7
+868,Pro Headphones,Electronics,42325,4.5
+869,Smart Yoga Mat,Sports,37576,3.9
+870,Ultra Green Tea,Grocery,40664,3.3
+871,Lite First Aid Kit,Health,36084,5.0
+872,Pro Desk Lamp,Home,17833,4.2
+873,Neo Massage Gun,Health,27102,3.4
+874,Prime Multivitamin,Health,8149,4.2
+875,Pro Memory Foam Pillow,Home,1496,4.8
+876,Elite Smart Watch,Electronics,25016,3.4
+877,Pro Hoodie,Fashion,2890,4.7
+878,Max Bluetooth Speaker,Electronics,15950,3.3
+879,Elite Coffee Maker,Home,3445,4.0
+880,Eco Green Tea,Grocery,10279,4.8
+881,Premium Vacuum Cleaner,Home,33186,4.2
+882,Ultra Bike Helmet,Automotive,37398,3.2
+883,Lite Board Game,Toys,38172,3.0
+884,Smart Vacuum Cleaner,Home,33326,3.6
+885,Max Sunglasses,Fashion,18031,4.4
+886,Lite Dumbbells,Sports,5679,3.2
+887,Smart Power Bank,Electronics,9385,4.7
+888,Lite BP Monitor,Health,15630,4.5
+889,Premium Basmati Rice 5kg,Grocery,26123,3.4
+890,Smart Honey,Grocery,41195,3.0
+891,Lite Face Wash,Beauty,11364,4.9
+892,Neo Bike Helmet,Automotive,33780,4.7
+893,Smart Biography,Books,42646,4.3
+894,Smart Bedsheet Set,Home,1704,4.0
+895,Lite Desk Lamp,Home,3475,3.5
+896,Elite Sunscreen,Beauty,24132,3.1
+897,Neo Perfume,Beauty,11735,4.5
+898,Max Bedsheet Set,Home,37896,3.2
+899,Max Hair Dryer,Beauty,20157,3.0
+900,Pro Car Vacuum,Automotive,16335,3.9
+901,Smart Mixed Nuts,Grocery,13592,4.2
+902,Pro Board Game,Toys,9816,4.9
+903,Pro Instant Coffee,Grocery,562,4.2
+904,Max Thermometer,Health,23890,4.0
+905,Neo Mixed Nuts,Grocery,40316,3.8
+906,Smart Yoga Mat,Sports,16340,4.9
+907,Neo Running Shoes,Sports,25057,4.6
+908,Ultra Hair Dryer,Beauty,33133,4.8
+909,Neo Building Blocks,Toys,26997,3.5
+910,Ultra Bedsheet Set,Home,1832,4.1
+911,Smart Car Cover,Automotive,22557,3.9
+912,Max Science Fiction Novel,Books,32370,5.0
+913,Ultra Denim Jeans,Fashion,38176,3.6
+914,Max 4K Monitor,Electronics,6351,3.9
+915,Max Coffee Maker,Home,41831,3.8
+916,Max Perfume,Beauty,43927,4.1
+917,Neo Water Bottle,Sports,42842,3.9
+918,Elite Green Tea,Grocery,8414,4.5
+919,Prime Power Bank,Electronics,32352,3.8
+920,Premium Tyre Inflator,Automotive,26215,3.6
+921,Lite Perfume,Beauty,31428,3.0
+922,Elite Bedsheet Set,Home,39539,3.9
+923,Lite Green Tea,Grocery,16698,3.9
+924,Smart Fitness Tracker,Sports,29675,4.9
+925,Smart Building Blocks,Toys,5718,3.3
+926,Neo Olive Oil 1L,Grocery,9751,3.4
+927,Prime Memory Foam Pillow,Home,19507,4.3
+928,Ultra Bluetooth Speaker,Electronics,30585,3.2
+929,Ultra Tyre Inflator,Automotive,16036,4.4
+930,Pro Tyre Inflator,Automotive,28437,4.6
+931,Max Thermometer,Health,17960,4.6
+932,Neo Desk Lamp,Home,20383,4.5
+933,Ultra Coffee Maker,Home,4309,4.0
+934,Neo Kids Storybook,Books,3967,3.3
+935,Pro Hoodie,Fashion,2679,4.1
+936,Ultra Board Game,Toys,10742,4.0
+937,Smart Instant Coffee,Grocery,10709,4.1
+938,Eco Yoga Mat,Sports,25937,4.4
+939,Lite Manga,Books,45063,4.1
+940,Elite Honey,Grocery,35243,3.5
+941,Ultra Face Cream,Beauty,24284,3.5
+942,Max Board Game,Toys,12370,3.4
+943,Eco Doll House,Toys,5920,3.2
+944,Prime Memory Foam Pillow,Home,10155,3.5
+945,Max Yoga Mat,Sports,44000,3.8
+946,Prime RC Car,Toys,5154,4.8
+947,Max Desk Lamp,Home,18399,4.2
+948,Prime Face Wash,Beauty,38189,4.3
+949,Ultra Honey,Grocery,24389,3.5
+950,Ultra Cookbook,Books,10920,4.0
+951,Ultra Memory Foam Pillow,Home,39671,3.8
+952,Prime Sneakers,Fashion,873,4.8
+953,Max Sunglasses,Fashion,36856,3.2
+954,Max Dash Cam,Automotive,13228,4.6
+955,Eco Headphones,Electronics,14697,3.3
+956,Max Board Game,Toys,24800,3.9
+957,Max Phone Holder,Automotive,34674,4.6
+958,Elite Dumbbells,Sports,44950,4.5
+959,Max Science Fiction Novel,Books,15525,3.4
+960,Neo Manga,Books,17181,3.3
+961,Elite Kids Storybook,Books,45133,4.7
+962,Prime Vacuum Cleaner,Home,36564,3.3
+963,Max Phone Holder,Automotive,36054,4.1
+964,Elite Denim Jeans,Fashion,18419,3.3
+965,Elite Bike Helmet,Automotive,2566,3.0
+966,Ultra Mixed Nuts,Grocery,33246,4.3
+967,Pro Honey,Grocery,24081,4.7
+968,Neo Seat Cover,Automotive,34232,3.1
+969,Premium Hair Dryer,Beauty,37124,3.7
+970,Eco Running Shoes,Sports,23807,4.7
+971,Eco Jigsaw Puzzle,Toys,46895,3.2
+972,Premium RC Car,Toys,24957,4.3
+973,Prime Phone Holder,Automotive,6394,3.9
+974,Neo Multivitamin,Health,13342,4.3
+975,Max 4K Monitor,Electronics,8643,4.2
+976,Eco Thermometer,Health,25230,3.9
+977,Max Sunglasses,Fashion,45755,3.5
+978,Premium Running Shoes,Sports,43242,3.2
+979,Elite Lipstick,Beauty,8052,4.7
+980,Max Wall Clock,Home,13257,4.4
+981,Prime Instant Coffee,Grocery,35169,4.5
+982,Eco Hair Serum,Beauty,14645,4.1
+983,Lite Wireless Mouse,Electronics,30736,3.1
+984,Ultra Bedsheet Set,Home,4294,4.3
+985,Eco Power Bank,Electronics,43574,3.7
+986,Ultra Green Tea,Grocery,18370,5.0
+987,Prime Seat Cover,Automotive,36277,3.6
+988,Smart Manga,Books,15293,4.7
+989,Smart Jigsaw Puzzle,Toys,19443,3.6
+990,Premium BP Monitor,Health,32888,3.7
+991,Max Mystery Thriller,Books,42970,4.6
+992,Neo Bike Helmet,Automotive,29405,5.0
+993,Ultra Dumbbells,Sports,48923,3.2
+994,Eco 4K Monitor,Electronics,41541,3.9
+995,Eco Sunscreen,Beauty,28440,4.8
+996,Smart Sneakers,Fashion,6008,4.8
+997,Prime RC Car,Toys,43447,3.0
+998,Elite Multivitamin,Health,14875,3.6
+999,Pro Oats,Grocery,11504,3.7
+1000,Prime Massage Gun,Health,17096,3.5
